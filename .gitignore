@@ -1,0 +1,30 @@
+# addswimuser.w is the only source.  Everything ctangle, cweave, pdflatex,
+# cc and gcov produce is generated and is not committed.
+addswimuser
+addswimuser-cov
+addswimuser-cov.dSYM/
+addswimuser.c
+addswimuser.tex
+addswimuser.idx
+addswimuser.scn
+
+# LaTeX and pdftex auxiliaries
+*.aux
+*.log
+*.out
+*.toc
+*.lof
+*.lot
+
+# Coverage
+*.gcno
+*.gcda
+*.gcov
+
+# Test working files
+tests/work/
+tests/__pycache__/
+
+# The PDFs are deliverables and are committed deliberately; remove the
+# next line if they should be rebuilt from source instead.
+!*.pdf
