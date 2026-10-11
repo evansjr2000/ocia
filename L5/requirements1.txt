@@ -1,0 +1,8 @@
+1.  Explain where the modern bible comes from.  Include how it was derived from the Septuagint,
+and the Vulgate.  Explain where the Septuagint comes from, and the where the Vulgate originated.
+Explain how the Dead Sea Scrolls confirm the authenticity of the bible.
+
+2.  Briefly explain how the Jewish Bible changed after the destruction of the Temple in 70 AD.
+
+3.  Put all this in a LaTeX document.
+
