@@ -1,0 +1,588 @@
+\documentclass[11pt]{article}
+
+% ---------------------------------------------------------------
+%  OCIA Lesson 6: Isaiah and Cyrus, Two Psalms,
+%  Sola Scriptura, and Just War Theory
+% ---------------------------------------------------------------
+
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage[margin=1in]{geometry}
+\usepackage{parskip}
+\usepackage{fancyhdr}
+\usepackage{xcolor}
+\usepackage[expansion=false]{microtype}
+\usepackage{array}
+\usepackage{enumitem}
+\usepackage[hidelinks]{hyperref}
+
+% ---- Colours ----
+\definecolor{churchblue}{RGB}{31,56,100}
+\definecolor{churchgold}{RGB}{153,101,21}
+
+% ---- Section styling ----
+\makeatletter
+\renewcommand\section{\@startsection{section}{1}{\z@}%
+  {-3.5ex \@plus -1ex \@minus -.2ex}%
+  {2.3ex \@plus.2ex}%
+  {\normalfont\Large\bfseries\color{churchblue}}}
+\renewcommand\subsection{\@startsection{subsection}{2}{\z@}%
+  {-3.25ex\@plus -1ex \@minus -.2ex}%
+  {1.5ex \@plus .2ex}%
+  {\normalfont\large\bfseries\color{churchgold}}}
+\makeatother
+
+% ---- Headers / footers ----
+\pagestyle{fancy}
+\fancyhf{}
+\renewcommand{\headrulewidth}{0.4pt}
+\lhead{\small\itshape OCIA Lesson 6 --- Prophets, Psalms, Scripture, and War}
+\rhead{\small\thepage}
+\cfoot{}
+
+% ---- Key-point box (plain LaTeX) ----
+\newenvironment{keypoint}
+  {\par\medskip\noindent\begin{tabular}{|p{0.92\textwidth}|}\hline\rule{0pt}{2.5ex}\bfseries\color{churchblue}Key point:\ \normalfont\color{black}}
+  {\\[0.6ex]\hline\end{tabular}\par\medskip}
+
+% ---- Psalm text: verse numbers set as small superscripts ----
+\newcommand{\vs}[1]{\textsuperscript{\textbf{\color{churchgold}#1}}\,}
+\newenvironment{psalmtext}
+  {\begin{quote}\setlength{\parskip}{0.5ex}}
+  {\end{quote}}
+
+% ---------------------------------------------------------------
+\begin{document}
+
+\begin{center}
+  {\LARGE\bfseries\color{churchblue} Prophets, Psalms, Scripture, and War\par}
+  \vspace{0.3cm}
+  {\large\bfseries\color{churchblue} Isaiah and Cyrus, Psalms 14 and 137,\\
+   \emph{Sola Scriptura}, and the Just War Tradition\par}
+  \vspace{0.4cm}
+  {\large Order of Christian Initiation of Adults --- Lesson 6\par}
+\end{center}
+
+\tableofcontents
+
+% ===============================================================
+\section{Quick Answers}
+
+\begin{center}
+\begin{tabular}{|p{0.36\textwidth}|>{\raggedright\arraybackslash}p{0.54\textwidth}|}
+\hline
+\textbf{Question} & \textbf{Short answer} \\ \hline
+When did Isaiah live? &
+  Isaiah of Jerusalem prophesied from about \textbf{740 BC to about 700 BC},
+  under Kings Uzziah, Jotham, Ahaz, and Hezekiah of Judah. \\ \hline
+When did he predict Cyrus? &
+  Traditionally, \textbf{about 700 BC} --- some 160 years before Cyrus freed
+  the Jews in \textbf{538 BC}. Many modern scholars date Isaiah 40--55 to
+  about \textbf{550--539 BC}, written by a later prophet in Isaiah's
+  tradition. \\ \hline
+``The fool says in his heart, `There is no God''' &
+  \textbf{Psalm 14:1}, repeated almost word for word in \textbf{Psalm 53:1}
+  (Psalms 13 and 52 in the Douay--Rheims numbering). \\ \hline
+``By the waters of Babylon \ldots\ we wept'' &
+  \textbf{Psalm 137:1} (Psalm 136 in the Douay--Rheims numbering). \\ \hline
+Where did \emph{Sola Scriptura} come from? &
+  The Protestant Reformation, above all \textbf{Martin Luther} (1519--1521).
+  The Catholic Church teaches that God's Word comes to us through
+  \textbf{Scripture and Tradition together}, interpreted by the
+  \textbf{Magisterium}. \\ \hline
+What is Just War Theory? &
+  The Church's teaching, from St.\ Augustine and St.\ Thomas Aquinas, on the
+  strict conditions under which a nation may use armed force, and on how a
+  war may be fought (\emph{Catechism} 2307--2317). \\ \hline
+\end{tabular}
+\end{center}
+
+Scripture quotations in this handout are from the \emph{Revised Standard
+Version, Catholic Edition} (RSV-CE).
+
+% ===============================================================
+\section{When Did the Prophet Isaiah Live?}
+
+\subsection{Isaiah of Jerusalem}
+
+The book of Isaiah opens by dating the prophet's work:
+
+\begin{quote}
+The vision of Isaiah the son of Amoz, which he saw concerning Judah and
+Jerusalem in the days of Uzziah, Jotham, Ahaz, and Hezekiah, kings of
+Judah. \hfill (Isaiah 1:1)
+\end{quote}
+
+From this and other dates in the book we can place him:
+
+\begin{itemize}[leftmargin=*]
+  \item \textbf{His call (c.~740 BC):} Isaiah saw the Lord in the Temple
+        ``in the year that King Uzziah died'' (Isaiah 6:1). This is the
+        vision of the seraphim crying ``Holy, holy, holy is the \textsc{Lord}
+        of hosts'', the source of the \emph{Sanctus} we sing at every Mass.
+  \item \textbf{Under King Ahaz (c.~735--715 BC):} Isaiah gave the sign of
+        Immanuel: ``Behold, a virgin shall conceive and bear a son''
+        (Isaiah 7:14), which St.\ Matthew sees fulfilled in Christ
+        (Matthew 1:23).
+  \item \textbf{The fall of Samaria (722/721 BC):} Isaiah watched the
+        Assyrians destroy the northern kingdom of Israel.
+  \item \textbf{Under King Hezekiah (c.~715--687 BC):} Isaiah counselled the
+        king during the Assyrian King Sennacherib's siege of Jerusalem in
+        \textbf{701 BC} (Isaiah 36--37). This is the last event in which the
+        book shows him active.
+  \item \textbf{His death:} Jewish and Christian tradition (the Talmud and
+        the \emph{Ascension of Isaiah}) say that he was martyred under the
+        wicked King Manasseh, \emph{sawn in two}, early in the 7th century
+        BC. Hebrews 11:37 (``they were sawn in two'') is often read as a
+        reference to him.
+\end{itemize}
+
+Isaiah's contemporaries included the prophets \textbf{Hosea}, \textbf{Amos},
+and \textbf{Micah}.
+
+\subsection{One book, more than one era}
+
+The 66 chapters of Isaiah fall into three parts, and the later parts speak
+of times well after 700 BC:
+
+\begin{center}
+\begin{tabular}{|l|l|>{\raggedright\arraybackslash}p{0.5\textwidth}|}
+\hline
+\textbf{Chapters} & \textbf{Common name} & \textbf{Setting} \\ \hline
+1--39 & First Isaiah & Jerusalem under the Assyrian threat, c.~740--700 BC \\ \hline
+40--55 & Second Isaiah & The Babylonian Exile, near its end (c.~550--539 BC) \\ \hline
+56--66 & Third Isaiah & Jerusalem after the return (after 538 BC) \\ \hline
+\end{tabular}
+\end{center}
+
+For most of history, Jews and Christians held that Isaiah of Jerusalem wrote
+the whole book. Since the 18th century, most scholars, including most
+Catholic scholars today, hold that chapters 40--66 come from later prophets
+who carried on Isaiah's work, his ``school'' of disciples (compare Isaiah
+8:16). The introductions in modern Catholic Bibles such as the
+\emph{New American Bible} and the \emph{New Jerusalem Bible} present this
+view. The Church has not defined the question either way; what she teaches
+is that the \emph{whole} book, whoever its human authors, is the inspired
+Word of God.
+
+% ===============================================================
+\section{When Did Isaiah Predict Cyrus Freeing the Jews?}
+
+\subsection{The prophecy}
+
+Isaiah names Cyrus, the Persian king, twice:
+
+\begin{quote}
+\ldots\ who says of Cyrus, ``He is my shepherd, and he shall fulfil all my
+purpose''; saying of Jerusalem, ``She shall be built,'' and of the temple,
+``Your foundation shall be laid.'' \hfill (Isaiah 44:28)
+\end{quote}
+
+\begin{quote}
+Thus says the \textsc{Lord} to his anointed, to Cyrus, whose right hand I
+have grasped, to subdue nations before him \ldots \hfill (Isaiah 45:1)
+\end{quote}
+
+Cyrus is the only non-Israelite in the Bible called the Lord's
+\emph{anointed} (Hebrew \emph{mashiach}, ``messiah''). See also Isaiah 45:13:
+``he shall build my city and set my exiles free.''
+
+Even earlier, in the part of the book everyone agrees comes from Isaiah of
+Jerusalem, Isaiah warned King Hezekiah (c.~703--701 BC) that his treasures and
+descendants would one day be carried off to \textbf{Babylon}
+(Isaiah 39:5--7), more than a century before it happened.
+
+\subsection{The fulfilment}
+
+\begin{center}
+\begin{tabular}{|r|>{\raggedright\arraybackslash}p{0.72\textwidth}|}
+\hline
+\textbf{Date} & \textbf{Event} \\ \hline
+597 BC & Nebuchadnezzar takes King Jehoiachin and the leading citizens to Babylon \\ \hline
+587/586 BC & Jerusalem and Solomon's Temple destroyed; main deportation \\ \hline
+559 BC & Cyrus becomes king of Persia \\ \hline
+October 539 BC & Cyrus captures Babylon \\ \hline
+538 BC & Edict of Cyrus lets the Jews go home and rebuild the Temple (Ezra 1:1--4; 2 Chronicles 36:22--23) \\ \hline
+515 BC & The Second Temple is dedicated \\ \hline
+\end{tabular}
+\end{center}
+
+Cyrus's own policy of returning captive peoples and their gods to their homes
+is recorded on the \textbf{Cyrus Cylinder}, a clay cylinder found at Babylon
+in 1879 and now in the British Museum.
+
+\subsection{So when was the prediction made?}
+
+\begin{itemize}[leftmargin=*]
+  \item \textbf{The traditional view:} Isaiah of Jerusalem wrote the
+        prophecy about \textbf{700 BC}, so he named Cyrus roughly
+        \textbf{160 years} before the edict of 538 BC, and more than a
+        century before Cyrus was born. The Jewish historian
+        \textbf{Josephus} (\emph{Antiquities} 11.1.2, c.~AD 94) says
+        Cyrus himself read the prophecy, ``foretold by Isaiah one hundred
+        and forty years before the temple was demolished,'' and was moved
+        to fulfil it.
+  \item \textbf{The view of most modern scholars:} Chapters 40--55 were
+        written during the Exile, around \textbf{550--539 BC}, as Cyrus was
+        rising to power and conquering his way toward Babylon. On this
+        reading, a prophet in Isaiah's line announced to the exiles that
+        God was raising up Cyrus to set them free --- a prophecy given a
+        few years before its fulfilment in 538 BC.
+\end{itemize}
+
+\begin{keypoint}
+Either way, the message is the same: the God of Israel is Lord of history.
+He can use even a pagan emperor as his ``shepherd'' to keep his promises to
+his people (Isaiah 45:4--7).
+\end{keypoint}
+
+% ===============================================================
+\section{``The Fool Says in His Heart, `There Is No God'\,''}
+
+This verse opens \textbf{Psalm 14}, a psalm of David. The same psalm appears
+a second time, with small changes, as \textbf{Psalm 53}. In the Septuagint,
+the Vulgate, and the Douay--Rheims Bible, which number most psalms one lower,
+they are \textbf{Psalms 13 and 52}:
+
+\begin{quote}
+\emph{Dixit insipiens in corde suo: Non est Deus.} (Vulgate)\\
+The fool hath said in his heart: There is no God. (Douay--Rheims)
+\end{quote}
+
+In the Bible, the ``fool'' (Hebrew \emph{nabal}) is not someone of low
+intelligence but someone who lives as though God does not exist and will not
+judge. St.\ Paul quotes verses 1--3 in Romans 3:10--12 to show that all have
+sinned and need the grace of Christ.
+
+\subsection{Psalm 14}
+
+{\small\itshape To the choirmaster. Of David.}
+
+\begin{psalmtext}
+\vs{1}The fool says in his heart, ``There is no God.''
+They are corrupt, they do abominable deeds,
+there is none that does good.
+
+\vs{2}The \textsc{Lord} looks down from heaven upon the children of men,
+to see if there are any that act wisely,
+that seek after God.
+
+\vs{3}They have all gone astray, they are all alike corrupt;
+there is none that does good, no, not one.
+
+\vs{4}Have they no knowledge, all the evildoers
+who eat up my people as they eat bread,
+and do not call upon the \textsc{Lord}?
+
+\vs{5}There they shall be in great terror,
+for God is with the generation of the righteous.
+
+\vs{6}You would confound the plans of the poor,
+but the \textsc{Lord} is his refuge.
+
+\vs{7}O that deliverance for Israel would come out of Zion!
+When the \textsc{Lord} restores the fortunes of his people,
+Jacob shall rejoice, Israel shall be glad.
+\end{psalmtext}
+
+\subsection{Psalm 53 (the second version)}
+
+{\small\itshape To the choirmaster: according to Mahalath. A Maskil of David.}
+
+\begin{psalmtext}
+\vs{1}The fool says in his heart, ``There is no God.''
+They are corrupt, doing abominable iniquity;
+there is none that does good.
+
+\vs{2}God looks down from heaven upon the sons of men
+to see if there are any that are wise,
+that seek after God.
+
+\vs{3}They have all fallen away; they are all alike depraved;
+there is none that does good, no, not one.
+
+\vs{4}Have those who work evil no understanding,
+who eat up my people as they eat bread,
+and do not call upon God?
+
+\vs{5}There they are, in great terror,
+in terror such as has not been!
+For God will scatter the bones of the ungodly;
+they will be put to shame, for God has rejected them.
+
+\vs{6}O that deliverance for Israel would come from Zion!
+When God restores the fortunes of his people,
+Jacob will rejoice and Israel be glad.
+\end{psalmtext}
+
+The main differences: Psalm 53 calls God \emph{Elohim} (``God'') where
+Psalm 14 uses the divine name (``the \textsc{Lord}''), and verse 5 is
+reworked.
+
+% ===============================================================
+\section{``By the Waters of Babylon \ldots\ We Wept''}
+
+This is \textbf{Psalm 137} (\textbf{Psalm 136} in the Vulgate and
+Douay--Rheims numbering), the lament of the Jewish exiles in Babylon after the
+destruction of Jerusalem in 587 BC --- the very captivity from which Cyrus
+later freed them. Its Latin opening, \emph{Super flumina Babylonis}, has been
+set to music by many composers, and the Church sings it as the Responsorial
+Psalm on the \textbf{Fourth Sunday of Lent (Year B)}.
+
+\subsection{Psalm 137}
+
+\begin{psalmtext}
+\vs{1}By the waters of Babylon,
+there we sat down and wept,
+when we remembered Zion.
+
+\vs{2}On the willows there
+we hung up our lyres.
+
+\vs{3}For there our captors
+required of us songs,
+and our tormentors, mirth, saying,
+``Sing us one of the songs of Zion!''
+
+\vs{4}How shall we sing the \textsc{Lord}'s song
+in a foreign land?
+
+\vs{5}If I forget you, O Jerusalem,
+let my right hand wither!
+
+\vs{6}Let my tongue cleave to the roof of my mouth,
+if I do not remember you,
+if I do not set Jerusalem
+above my highest joy!
+
+\vs{7}Remember, O \textsc{Lord}, against the Edomites
+the day of Jerusalem,
+how they said, ``Rase it, rase it!
+Down to its foundations!''
+
+\vs{8}O daughter of Babylon, you devastator!
+Happy shall he be who requites you
+with what you have done to us!
+
+\vs{9}Happy shall he be who takes your little ones
+and dashes them against the rock!
+\end{psalmtext}
+
+\subsection{What about the last verse?}
+
+Verse 9 shocks modern readers, and it should. The psalms are honest prayer:
+they bring even raw grief and anger to God rather than acting on it. The
+Church does not hold up this verse as a model for Christians, who are
+commanded to love their enemies (Matthew 5:44), and the Liturgy of the Hours
+leaves it out. The Fathers read it spiritually: St.\ Augustine, and later
+St.\ Benedict in the Prologue to his \emph{Rule}, teach that the ``little
+ones'' of Babylon are sinful thoughts, which we should dash against the rock
+--- Christ --- while they are still small.
+
+% ===============================================================
+\section{\texorpdfstring{\emph{Sola Scriptura}}{Sola Scriptura}: Where Did It Come From?}
+
+\subsection{The meaning of the phrase}
+
+\emph{Sola Scriptura} is Latin for ``by Scripture alone.'' It is the
+Protestant teaching that the Bible is the \textbf{only infallible rule} of
+Christian faith and practice, so that every other authority --- the Church
+Fathers, councils, popes, and Tradition --- must be judged by Scripture and
+has no binding authority of its own. (Classical Protestantism did not throw
+out all tradition: it treats tradition as useful, but always subject to
+correction by the Bible.)
+
+\subsection{Its origin}
+
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Forerunners:} In the 14th and 15th centuries,
+        \textbf{John Wycliffe} in England and \textbf{Jan Hus} in Bohemia
+        appealed to the Bible against the authority of the Church of their
+        day.
+  \item \textbf{The Leipzig Debate (1519):} Debating the Catholic theologian
+        Johann Eck, \textbf{Martin Luther} was pushed to admit that he
+        believed popes and even ecumenical councils could err. Only
+        Scripture, he concluded, could be the final authority.
+  \item \textbf{Luther's writings (1520):} In his \emph{Assertio omnium
+        articulorum} Luther wrote that he did not want to be bound by the
+        authority of any teachers but wanted \emph{Scripture alone to reign}
+        (\emph{solam scripturam regnare}), and that Scripture interprets
+        itself.
+  \item \textbf{The Diet of Worms (1521):} Ordered to recant before the
+        Emperor, Luther replied that unless he was convinced ``by the
+        testimony of the Scriptures or by clear reason \ldots\ my conscience
+        is captive to the Word of God.''
+  \item \textbf{Later confessions:} The principle was written into Protestant
+        statements of faith, such as the Lutheran \emph{Formula of Concord}
+        (1577), which calls Scripture ``the only rule and norm,'' and the
+        Calvinist \emph{Westminster Confession} (1646).
+\end{itemize}
+
+\emph{Sola Scriptura} is one of the so-called ``five \emph{solas}'' of the
+Reformation (Scripture alone, faith alone, grace alone, Christ alone, to the
+glory of God alone). The Reformers used these phrases, but grouping them as
+a list of five is a much later, 20th-century summary.
+
+\subsection{What the Catholic Church teaches}
+
+The Catholic Church teaches that God's revelation reaches us by \textbf{two
+modes of transmission from one source}:
+
+\begin{itemize}[leftmargin=*]
+  \item \textbf{Sacred Scripture} --- the Word of God put down in writing
+        under the inspiration of the Holy Spirit.
+  \item \textbf{Sacred Tradition} --- the Word of God handed on by the
+        Apostles by preaching, example, and the institutions they founded,
+        and passed on by their successors, the bishops.
+\end{itemize}
+
+These two ``flow from the same divine wellspring'' and together make up
+\textbf{one sacred deposit of the Word of God} (\emph{Dei Verbum} 9--10;
+\emph{Catechism} 80--84, 97). The task of authentically interpreting that
+Word belongs to the \textbf{Magisterium}, the teaching office of the Pope and
+the bishops in communion with him. ``This Magisterium is not superior to the
+Word of God, but is its servant'' (\emph{Dei Verbum} 10; \emph{Catechism} 86).
+
+The \emph{Catechism} puts it this way: the Church ``does not derive her
+certainty about all revealed truths from the holy Scriptures alone. Both
+Scripture and Tradition must be accepted and honored with equal sentiments
+of devotion and reverence'' (\emph{Catechism} 82, quoting \emph{Dei Verbum}
+9). The Council of Trent taught the same in 1546 (Session IV) in direct
+response to the Reformers.
+
+\subsection{Why Catholics do not hold \texorpdfstring{\emph{Sola Scriptura}}{Sola Scriptura}}
+
+\begin{itemize}[leftmargin=*]
+  \item \textbf{The Bible does not teach it.} No verse says Scripture alone
+        is the only rule of faith. St.\ Paul tells the Thessalonians to
+        ``hold to the traditions which you were taught by us, either by
+        word of mouth or by letter'' (2 Thessalonians 2:15).
+  \item \textbf{The Church came first.} The Church was preaching the Gospel
+        for some twenty years before the first New Testament book was
+        written. St.\ Paul calls the Church, not the Bible, ``the pillar and
+        bulwark of the truth'' (1 Timothy 3:15).
+  \item \textbf{The Bible does not list its own books.} The canon --- which
+        books belong in the Bible --- was recognised by the Church, through
+        Tradition, at councils such as Hippo (393) and Carthage (397). To
+        accept the New Testament at all is to rely on the Church's Tradition.
+  \item \textbf{Scripture needs an interpreter.} The Ethiopian eunuch asked,
+        ``How can I [understand], unless some one guides me?'' (Acts 8:31).
+        St.\ Peter warns that some things in Paul's letters are ``hard to
+        understand, which the ignorant and unstable twist'' (2 Peter 3:16).
+        The thousands of Protestant denominations that disagree on baptism,
+        the Eucharist, and salvation show what happens without one.
+  \item \textbf{Not everything was written down.} ``There are also many
+        other things which Jesus did; were every one of them to be written,
+        I suppose that the world itself could not contain the books''
+        (John 21:25).
+\end{itemize}
+
+\begin{keypoint}
+Catholics love the Bible: it is read at every Mass, and the Church urges
+daily reading of Scripture. But the Bible was born \emph{within} the Church,
+and it is read rightly \emph{within} the living Tradition of the Church that
+wrote, collected, and preserved it.
+\end{keypoint}
+
+% ===============================================================
+\section{What Is ``Just War Theory''?}
+
+\subsection{The basic idea}
+
+The Church teaches that peace is the goal and that war is always an evil to
+be avoided. ``All citizens and all governments are obliged to work for the
+avoidance of war'' (\emph{Catechism} 2308). Yet a nation, like a person, has
+a right and even a duty of \textbf{legitimate defence} against an unjust
+aggressor (\emph{Catechism} 2265, 2308). \textbf{Just War Theory} --- the
+Church calls it the ``just war doctrine'' --- sets out the strict conditions
+under which the use of armed force can be morally justified, and the limits
+that bind those who fight.
+
+\subsection{Where it came from}
+
+\begin{itemize}[leftmargin=*]
+  \item \textbf{St.\ Augustine of Hippo} (354--430) argued that a Christian
+        ruler could wage war, sorrowfully, to restrain evil and restore
+        peace: ``We do not seek peace in order to wage war, but we wage war
+        in order to have peace'' (\emph{Letter} 189).
+  \item \textbf{St.\ Thomas Aquinas} (1225--1274), in the \emph{Summa
+        Theologiae} (II--II, q.~40, a.~1), named three conditions:
+        \textbf{legitimate authority}, a \textbf{just cause}, and a
+        \textbf{right intention}.
+  \item \textbf{Francisco de Vitoria} and \textbf{Francisco Su\'arez}
+        (16th--17th centuries), Spanish Catholic theologians, developed the
+        tradition further, including rules for conduct in war. Their work
+        helped shape modern international law.
+\end{itemize}
+
+\subsection{When may a nation go to war? (\texorpdfstring{\emph{jus ad bellum}}{jus ad bellum})}
+
+The \emph{Catechism} (2309) lists the conditions, which must \emph{all} be
+met \emph{at one and the same time}:
+
+\begin{enumerate}[leftmargin=*]
+  \item \textbf{Just cause:} ``the damage inflicted by the aggressor on the
+        nation or community of nations must be lasting, grave, and
+        certain.''
+  \item \textbf{Last resort:} ``all other means of putting an end to it must
+        have been shown to be impractical or ineffective.''
+  \item \textbf{Probability of success:} ``there must be serious prospects of
+        success.''
+  \item \textbf{Proportionality:} ``the use of arms must not produce evils
+        and disorders graver than the evil to be eliminated. The power of
+        modern means of destruction weighs very heavily in evaluating this
+        condition.''
+\end{enumerate}
+
+To these the tradition adds Aquinas's \textbf{legitimate authority} (only
+those responsible for the common good may declare war, not private persons)
+and \textbf{right intention} (the aim must be a just peace, not revenge or
+conquest). The \emph{Catechism} adds that judging whether the conditions are
+met ``belongs to the prudential judgment of those who have responsibility for
+the common good.''
+
+\subsection{How must a war be fought? (\texorpdfstring{\emph{jus in bello}}{jus in bello})}
+
+\begin{itemize}[leftmargin=*]
+  \item \textbf{The moral law still applies.} ``The mere fact that war has
+        regrettably broken out does not mean that everything becomes
+        licit between the warring parties'' (\emph{Catechism} 2312).
+  \item \textbf{Non-combatants must be protected.} Civilians, wounded
+        soldiers, and prisoners must be respected and treated humanely
+        (\emph{Catechism} 2313).
+  \item \textbf{No indiscriminate destruction.} ``Every act of war directed
+        to the indiscriminate destruction of whole cities or vast areas with
+        their inhabitants is a crime against God and man, which merits firm
+        and unequivocal condemnation'' (\emph{Catechism} 2314, quoting
+        Vatican~II, \emph{Gaudium et Spes} 80).
+  \item \textbf{Unjust orders must be refused.} Genocide and other acts that
+        violate the law of nations are crimes, and ``blind obedience does not
+        suffice to excuse those who carry them out'' (\emph{Catechism} 2313).
+\end{itemize}
+
+\subsection{Soldiers and conscience}
+
+Those who serve in the armed forces ``are servants of the security and
+freedom of nations'' and, if they carry out their duty honourably, ``truly
+contribute to the common good'' (\emph{Catechism} 2310). At the same time,
+governments should make fair provision for \textbf{conscientious objectors}
+who refuse to bear arms, provided they serve the community in another way
+(\emph{Catechism} 2311).
+
+\subsection{Recent popes}
+
+Modern popes have stressed how hard it is for a modern war to meet these
+conditions. St.\ John XXIII (\emph{Pacem in Terris}, 1963) and St.\ John
+Paul~II spoke out strongly against war, and Pope Francis wrote that ``it is
+very difficult nowadays to invoke the rational criteria elaborated in earlier
+centuries to speak of the possibility of a `just war'\,'' (\emph{Fratelli
+Tutti} 258, 2020). The just war conditions remain the Church's teaching, but
+they are a \emph{restraint} on war, never an excuse for it.
+
+\begin{keypoint}
+Just War Theory does not ask ``How can we justify this war?'' It asks
+``Is there any way this use of force can be reconciled with the command to
+love our neighbour --- and if not, how do we avoid it?''
+\end{keypoint}
+
+\end{document}

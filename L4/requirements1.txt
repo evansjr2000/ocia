@@ -1,0 +1,16 @@
+1. Jesus Christ revealed who he is.  Here are some quotes from the bible where he spoke:
+
+A. John 4:25-26
+B. John 6:48
+C. John 8:12
+D  John 10:14-15
+E. John 11:25-27
+F.  John 15:1
+G. John 17:1-3
+
+Find these quotes in the Knox Catholic Bible and create a LaTeX document with them
+quoted therein.
+
+2.  John the Evangelist wrote some epistles in which he described how to know if
+you love God.  Find these quotes in the Knox Bible and put them into the same LateX document.
+
